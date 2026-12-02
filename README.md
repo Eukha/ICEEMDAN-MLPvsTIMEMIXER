@@ -20,7 +20,19 @@ for that scenario should be interpreted with caution.
 In the notebook's one-step testing strategy, the actual input is refreshed
 once per forecast block; k-step testing recursively feeds back predictions.
 
-## Data and external code
+## Data
+
+The study uses daily closing prices, in EUR, for European Union Allowance
+(EUA) futures from 2 January 2013 to 30 June 2026. The source is
+[Investing.com historical data](https://www.investing.com/commodities/european-union-allowance-eua-year-futures-historical-data).
+The original series contains 3,468 observations; linear interpolation on a
+business-day calendar produces 3,520 observations.
+
+The historical data are not included in this repository. For download and
+file placement instructions, see the [dependency notes](docs/DEPENDENCIES.md#data-download-and-placement).
+Access and redistribution are subject to the provider's terms.
+
+## External code
 
 Historical EUA prices, data-derived tables and figures, forecasts, trained
 weights, caches, and external source code are not included. Obtain the input
