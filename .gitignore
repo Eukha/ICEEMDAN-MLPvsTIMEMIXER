@@ -1,0 +1,12 @@
+# Local inputs, externally obtained third-party code, and generated material
+/data/
+/source/
+/artifacts/
+/results/
+/outputs/
+**/.ipynb_checkpoints/
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
