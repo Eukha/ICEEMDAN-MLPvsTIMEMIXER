@@ -1,0 +1,3 @@
+# Keep every committed byte stable across platforms for the SHA-256 manifest
+# and the notebook's checks of the original TimeMixer source files.
+* -text

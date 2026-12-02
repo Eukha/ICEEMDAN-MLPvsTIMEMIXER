@@ -7,6 +7,7 @@ scipy>=1.10,<2
 statsmodels>=0.14,<1
 torch>=2.1,<3
 ipython>=8,<10
+ipykernel>=6,<8
 jupyterlab>=4,<5
 
 # MATLAB Engine is intentionally omitted. Install the release-matched Engine:

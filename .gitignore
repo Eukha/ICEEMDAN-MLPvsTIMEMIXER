@@ -1,6 +1,24 @@
 # Local inputs, externally obtained third-party code, and generated material
 /data/
-/source/
+# Only the audited TimeMixer files and its license may be tracked.
+/source/*
+!/source/TimeMixer-main/
+!/source/iceemdan_ref_kode/
+/source/iceemdan_ref_kode/*
+!/source/iceemdan_ref_kode/iceemdan_backend.py
+/source/TimeMixer-main/*
+!/source/TimeMixer-main/LICENSE
+!/source/TimeMixer-main/models/
+!/source/TimeMixer-main/layers/
+!/source/TimeMixer-main/utils/
+/source/TimeMixer-main/models/*
+!/source/TimeMixer-main/models/TimeMixer.py
+/source/TimeMixer-main/layers/*
+!/source/TimeMixer-main/layers/Autoformer_EncDec.py
+!/source/TimeMixer-main/layers/Embed.py
+!/source/TimeMixer-main/layers/StandardNorm.py
+/source/TimeMixer-main/utils/*
+!/source/TimeMixer-main/utils/timefeatures.py
 /artifacts/
 /results/
 /outputs/
